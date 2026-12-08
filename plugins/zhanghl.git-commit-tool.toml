@@ -1,6 +1,0 @@
-repository = "https://github.com/807756040706/GitCommitTool-Rust"
-
-[[versions]]
-version = "0.3.0"
-package = "https://github.com/807756040706/GitCommitTool-Rust/releases/download/v0.3.0/zhanghl.git-commit-tool-0.3.0.oiplugin"
-sha256 = "43b45e5da56dccc48c87a993e438f64f6ef86d780f3a193f221a3b688eebdb48"
